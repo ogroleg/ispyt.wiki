@@ -2,9 +2,9 @@
 
 <table>
   <tr>
-    <td>Name</td>
-    <td>Type</td>
-    <td>Description</td>
+    <td><b>Name</b></td>
+    <td><b>Type</b></td>
+    <td><b>Description</b></td>
   </tr>
   <tr>
     <td>Year</td>
@@ -139,9 +139,9 @@
 
 <table>
   <tr>
-    <td>Name</td>
-    <td>Type</td>
-    <td>Description</td>
+    <td><b>Name</b></td>
+    <td><b>Type</b></td>
+    <td><b>Description</b></td>
   </tr>
   <tr>
     <td>Area_id_old</td>
@@ -165,9 +165,9 @@
 
 <table>
   <tr>
-    <td>Name</td>
-    <td>Type</td>
-    <td>Description</td>
+    <td><b>Name</b></td>
+    <td><b>Type</b></td>
+    <td><b>Description</b></td>
   </tr>
   <tr>
     <td>Area_id_old</td>
@@ -201,9 +201,9 @@
 
 <table>
   <tr>
-    <td>Name</td>
-    <td>Type</td>
-    <td>Description</td>
+    <td><b>Name</b></td>
+    <td><b>Type</b></td>
+    <td><b>Description</b></td>
   </tr>
   <tr>
     <td>Univ_id</td>
